@@ -1,0 +1,10 @@
+adapter-web-service-configs:
+  Configs:
+    DebitAddRq:
+      - url: "http://localhost:8078/mockAman/auth_aman"
+        timeout: 45000
+      - url: "http://localhost:8078/mockAman/submit"
+        timeout: 45000
+    DebitRevRq:
+      - url: "http://localhost:8078/mockAman/pmtInq"
+        timeout: 45000

@@ -1,0 +1,13 @@
+adaptersConfigs:
+  configs:
+    DebitAddRq:
+      - transformer: AuthServiceTransformerImpl
+        connector: AuthServiceConnectorImpl
+      - transformer: PmtInqTransformerImpl
+        connector: PmtSubmitConnectorImpl
+    DebitRevRq:
+      - transformer: DebitRevTransformerImpl
+        connector: DebitRevConnectorImpl
+
+
+

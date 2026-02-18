@@ -1,0 +1,22 @@
+server:
+  port: 8021
+spring:
+  application:
+    name: AmanSofAdapter
+  config:
+    import:
+      - "classpath:adapter/Configuration/adapterConfiguration.yml"
+      - "classpath:adapter/StatusCode/adapterStatusCodeConfiguration.yml"
+      - "classpath:adapter/web/adapterWebServiceConfigs.yml"
+      - "classpath:adapter/generalConfiguration/generalConfiguration.yml"
+      - "classpath:adapter/BTC/BTcConfiguration.yml"
+
+logging:
+  level:
+    org.springframework: info
+    com.fawry: info
+    root: info
+xsd:
+  schema:
+    path: classpath:XSD/SOF/SOFOnlineService_schema.xsd
+

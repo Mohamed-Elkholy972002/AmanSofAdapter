@@ -1,0 +1,21 @@
+general-config:
+  language: "en-gb"
+  SecurityChannel: "channel"
+
+  AccountNumber: "12201025536"
+  Password: "F@wry0ffline2023"
+
+  org_fcrn: "Trx_Inquiry_By_FCRN"
+
+
+  prefix1: "prefix1"
+  prefix2: "prefix2"
+  prefix3: "prefix3"
+  prefix4: "prefix4"
+  prefix5: "prefix5"
+  prefix6: "prefix6"
+  prefix7: "prefix7"
+#  secretKey : "e3c59f40-4c8b-42bc-be08-0121e85fc664"
+#  serviceCodeApproveTransaction : "submitPurchaseRq"
+#  serviceCodeReverseTransaction : "reverseRq"
+#  algorithm : "SHA256"
